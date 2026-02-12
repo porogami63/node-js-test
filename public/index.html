@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Node.js File Server</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Node.js File Server</h1>
+            <p>A simple file server with static file serving and upload capabilities</p>
+        </header>
+
+        <main>
+            <section class="info-section">
+                <h2>Welcome to the File Server</h2>
+                <p>This server demonstrates:</p>
+                <ul>
+                    <li>Static file serving (HTML, CSS, JS, images)</li>
+                    <li>Dynamic content type detection</li>
+                    <li>File upload functionality</li>
+                    <li>Error handling and validation</li>
+                </ul>
+            </section>
+
+            <section class="upload-section">
+                <h2>File Upload</h2>
+                <p>Upload files using the form below. Allowed file types: images (JPEG, PNG, GIF, WebP), text files, PDF, CSS, and JavaScript files.</p>
+                
+                <form id="uploadForm" enctype="multipart/form-data">
+                    <div class="form-group">
+                        <label for="fileInput">Select a file:</label>
+                        <input type="file" id="fileInput" name="file" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Upload File</button>
+                </form>
+
+                <div id="uploadMessage" class="message"></div>
+            </section>
+
+            <section class="files-section">
+                <h2>Uploaded Files</h2>
+                <button id="refreshBtn" class="btn-secondary">Refresh List</button>
+                <div id="filesList" class="files-list"></div>
+            </section>
+
+            <section class="test-section">
+                <h2>Test Static Files</h2>
+                <p>Test the file server by accessing these files:</p>
+                <ul>
+                    <li><a href="test.html">Test HTML Page</a></li>
+                    <li><a href="script.js">Test JavaScript File</a></li>
+                    <li><a href="style.css">CSS Stylesheet</a></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>Built with Node.js using fs and http modules</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

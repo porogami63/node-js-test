@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page - File Server</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧪 Test Page</h1>
+            <p>This is a test HTML page served by the Node.js file server</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Static File Serving Test</h2>
+                <p>If you can see this page, the file server is working correctly!</p>
+                <p>The server successfully:</p>
+                <ul>
+                    <li> Read the HTML file from the public directory</li>
+                    <li>Detected the content type (text/html)</li>
+                    <li>Served the file with proper headers</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>JavaScript Test</h2>
+                <p>Check the browser console to see if script.js loaded correctly.</p>
+                <button onclick="testFunction()" class="btn-primary">Test JavaScript</button>
+                <p id="testResult"></p>
+            </section>
+
+            <section>
+                <h2>Navigation</h2>
+                <p><a href="index.html">← Back to Home</a></p>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function testFunction() {
+            document.getElementById('testResult').textContent = 'JavaScript is working! ✅';
+        }
+    </script>
+</body>
+</html>

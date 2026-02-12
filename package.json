@@ -1,0 +1,17 @@
+{
+  "name": "node-file-server",
+  "version": "1.0.0",
+  "description": "A Node.js file server with static file serving and file upload functionality",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "file-server",
+    "static-files",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC"
+}
